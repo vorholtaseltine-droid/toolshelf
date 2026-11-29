@@ -1,0 +1,39 @@
+name: Weekly toolshelf refresh
+
+# Refreshes GitHub star counts + history and discovers new repos for the
+# toolshelf page. Moved here from the Simular Box on 2026-11-28 because the
+# Box sleeps when idle and the Monday runs had stopped (last run 2026-11-11).
+# update.py is stdlib-only Python; it reads data.json beside itself and
+# writes it back in place. index.html is not touched (it reads data.json).
+# Token: the built-in GITHUB_TOKEN is enough - everything queried is public.
+
+on:
+  schedule:
+    - cron: '0 17 * * 1'  # Mondays 17:00 UTC = 09:00 PST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Refresh star counts and discover new repos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 update.py
+
+      - name: Commit updated data.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Weekly toolshelf refresh ($(date +%Y-%m-%d))"
+            git push
+          fi
