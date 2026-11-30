@@ -15,10 +15,14 @@
     [
      "2026-11-29",
      43027
+    ],
+    [
+     "2026-11-30",
+     43083
     ]
    ],
-   "stars": 43027,
-   "pushed": "2026-11-24",
+   "stars": 43083,
+   "pushed": "2026-11-30",
    "archived": false
   },
   {
@@ -36,9 +40,13 @@
     [
      "2026-11-29",
      121063
+    ],
+    [
+     "2026-11-30",
+     121553
     ]
    ],
-   "stars": 121063,
+   "stars": 121553,
    "pushed": "2026-11-24",
    "archived": false
   },
@@ -57,9 +65,13 @@
     [
      "2026-11-29",
      202008
+    ],
+    [
+     "2026-11-30",
+     202701
     ]
    ],
-   "stars": 202008,
+   "stars": 202701,
    "pushed": "2026-11-16",
    "archived": false
   },
@@ -78,10 +90,14 @@
     [
      "2026-11-29",
      120483
+    ],
+    [
+     "2026-11-30",
+     120831
     ]
    ],
-   "stars": 120483,
-   "pushed": "2026-11-29",
+   "stars": 120831,
+   "pushed": "2026-11-30",
    "archived": false
   },
   {
@@ -99,10 +115,14 @@
     [
      "2026-11-29",
      101278
+    ],
+    [
+     "2026-11-30",
+     101725
     ]
    ],
-   "stars": 101278,
-   "pushed": "2026-11-28",
+   "stars": 101725,
+   "pushed": "2026-11-30",
    "archived": false
   },
   {
@@ -120,10 +140,14 @@
     [
      "2026-11-29",
      36178
+    ],
+    [
+     "2026-11-30",
+     36451
     ]
    ],
-   "stars": 36178,
-   "pushed": "2026-11-28",
+   "stars": 36451,
+   "pushed": "2026-11-29",
    "archived": false
   },
   {
@@ -141,9 +165,13 @@
     [
      "2026-11-29",
      209
+    ],
+    [
+     "2026-11-30",
+     211
     ]
    ],
-   "stars": 209,
+   "stars": 211,
    "pushed": "2026-11-23",
    "archived": false
   },
@@ -162,9 +190,13 @@
     [
      "2026-11-29",
      239
+    ],
+    [
+     "2026-11-30",
+     245
     ]
    ],
-   "stars": 239,
+   "stars": 245,
    "pushed": "2026-11-23",
    "archived": false
   },
@@ -183,9 +215,13 @@
     [
      "2026-11-29",
      5323
+    ],
+    [
+     "2026-11-30",
+     5465
     ]
    ],
-   "stars": 5323,
+   "stars": 5465,
    "pushed": "2026-11-06",
    "archived": false
   },
@@ -204,9 +240,13 @@
     [
      "2026-11-29",
      198
+    ],
+    [
+     "2026-11-30",
+     200
     ]
    ],
-   "stars": 198,
+   "stars": 200,
    "pushed": "2026-10-12",
    "archived": false
   },
@@ -224,6 +264,10 @@
     ],
     [
      "2026-11-29",
+     34
+    ],
+    [
+     "2026-11-30",
      34
     ]
    ],
@@ -246,230 +290,247 @@
     [
      "2026-11-29",
      2574
+    ],
+    [
+     "2026-11-30",
+     2605
     ]
    ],
-   "stars": 2574,
+   "stars": 2605,
    "pushed": "2026-11-25",
    "archived": false
   }
  ],
  "candidates": [
   {
-   "n": "heygen-com/hyperframes",
-   "u": "https://github.com/heygen-com/hyperframes",
+   "n": "DietrichGebert/ponytail",
+   "u": "https://github.com/DietrichGebert/ponytail",
    "cat": "dev",
-   "stars": 92197,
-   "d": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 202112,
+   "d": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "cost": "unk",
+   "src": "github",
+   "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
+  },
+  {
+   "n": "Leonxlnx/taste-skill",
+   "u": "https://github.com/Leonxlnx/taste-skill",
+   "cat": "dev",
+   "stars": 123515,
+   "d": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "cost": "unk",
+   "src": "github",
+   "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
+  },
+  {
+   "n": "pbakaus/impeccable",
+   "u": "https://github.com/pbakaus/impeccable",
+   "cat": "dev",
+   "stars": 119438,
+   "d": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 Apache-2.0；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "obsidianmd/obsidian-skills",
-   "u": "https://github.com/obsidianmd/obsidian-skills",
+   "n": "paperclipai/paperclip",
+   "u": "https://github.com/paperclipai/paperclip",
    "cat": "dev",
-   "stars": 54699,
-   "d": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 118424,
+   "d": "The open-source app everyone uses to manage agents at work",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "JuneYaooo/rea-video",
-   "u": "https://github.com/JuneYaooo/rea-video",
+   "n": "nexu-io/open-design",
+   "u": "https://github.com/nexu-io/open-design",
    "cat": "dev",
-   "stars": 14270,
-   "d": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 110367,
+   "d": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 Apache-2.0；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "Jakeschincariol/replica-skill",
-   "u": "https://github.com/Jakeschincariol/replica-skill",
+   "n": "Egonex-AI/Understand-Anything",
+   "u": "https://github.com/Egonex-AI/Understand-Anything",
    "cat": "dev",
-   "stars": 10924,
-   "d": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 94992,
+   "d": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI,",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "miqdadbadjuber/anti-slop",
-   "u": "https://github.com/miqdadbadjuber/anti-slop",
+   "n": "career-ops-hq/career-ops",
+   "u": "https://github.com/career-ops-hq/career-ops",
    "cat": "dev",
-   "stars": 10366,
-   "d": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 85722,
+   "d": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "Jakeschincariol/day-trader-skill",
-   "u": "https://github.com/Jakeschincariol/day-trader-skill",
+   "n": "coreyhaines31/marketingskills",
+   "u": "https://github.com/coreyhaines31/marketingskills",
    "cat": "dev",
-   "stars": 10049,
-   "d": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 63575,
+   "d": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "kaomei/stickman-video-director",
-   "u": "https://github.com/kaomei/stickman-video-director",
+   "n": "ayghri/i-have-adhd",
+   "u": "https://github.com/ayghri/i-have-adhd",
    "cat": "dev",
-   "stars": 8935,
-   "d": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 63128,
+   "d": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "kaankiziltug/logo-design-skill",
-   "u": "https://github.com/kaankiziltug/logo-design-skill",
+   "n": "K-Dense-AI/scientific-agent-skills",
+   "u": "https://github.com/K-Dense-AI/scientific-agent-skills",
    "cat": "dev",
-   "stars": 8024,
-   "d": "A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 59061,
+   "d": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biolog",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "alchaincyf/huashu-art-motion",
-   "u": "https://github.com/alchaincyf/huashu-art-motion",
+   "n": "agentskills/agentskills",
+   "u": "https://github.com/agentskills/agentskills",
    "cat": "dev",
-   "stars": 7887,
-   "d": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 27775,
+   "d": "Specification and documentation for Agent Skills",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "cost": "unk",
+   "src": "mcp",
+   "why": "MCP 官方注册表收录。已核对：开源许可证 Apache-2.0；创建满 30 天；90 天内有更新；非 fork、未归档"
+  },
+  {
+   "n": "google/elephant-goldfish-model",
+   "u": "https://github.com/google/elephant-goldfish-model",
+   "cat": "dev",
+   "stars": 24175,
+   "d": "Open-source plugin for designing and reviewing software with agents",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "cost": "unk",
+   "src": "github",
+   "why": "已核对：开源许可证 Apache-2.0；创建满 30 天；90 天内有更新；非 fork、未归档"
+  },
+  {
+   "n": "Ryze-AI-Adgent/open-seo-mcp-skills",
+   "u": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills",
+   "cat": "dev",
+   "stars": 10734,
+   "d": "Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your real GSC/GA4/ads data. claude mcp add ryze --transport http h",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "haydenschmitty/floorplan",
-   "u": "https://github.com/haydenschmitty/floorplan",
+   "n": "tigerless-labs/autoharness",
+   "u": "https://github.com/tigerless-labs/autoharness",
    "cat": "dev",
-   "stars": 7127,
-   "d": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 10394,
+   "d": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "QingYunA/answer-me-with-html",
-   "u": "https://github.com/QingYunA/answer-me-with-html",
+   "n": "patch-gg/pixelfx",
+   "u": "https://github.com/patch-gg/pixelfx",
    "cat": "dev",
-   "stars": 6711,
-   "d": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 10184,
+   "d": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "Appllama/appllama-skills",
-   "u": "https://github.com/Appllama/appllama-skills",
+   "n": "rehan-remade/universal-modder",
+   "u": "https://github.com/rehan-remade/universal-modder",
    "cat": "dev",
-   "stars": 5708,
-   "d": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "stars": 9957,
+   "d": "Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "nateherkai/scroll-craft",
-   "u": "https://github.com/nateherkai/scroll-craft",
-   "cat": "dev",
-   "stars": 5563,
-   "d": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "n": "shefq/blendrelay-mcp",
+   "u": "https://github.com/shefq/blendrelay-mcp",
+   "cat": "blender",
+   "stars": 57,
+   "d": "Open-source Blender AI add-on and MCP server for prompt-based 3D modeling, scene generation, Edit Mode changes, reference images, viewport sketches, and AI agents including Codex, Claude Code, and Ant",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
-   "n": "Jakeschincariol/founder-skill",
-   "u": "https://github.com/Jakeschincariol/founder-skill",
-   "cat": "dev",
-   "stars": 5357,
-   "d": "Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "cost": "unk",
-   "src": "github",
-   "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
-  },
-  {
-   "n": "nykooi1/vibe-wise",
-   "u": "https://github.com/nykooi1/vibe-wise",
-   "cat": "dev",
-   "stars": 4463,
-   "d": "A Claude Code / Codex plugin that helps you learn how to build while AI writes the code.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "cost": "unk",
-   "src": "github",
-   "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
-  },
-  {
-   "n": "cbrock84/headcount",
-   "u": "https://github.com/cbrock84/headcount",
-   "cat": "dev",
-   "stars": 2577,
-   "d": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and Chat",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "cost": "unk",
-   "src": "github",
-   "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
-  },
-  {
-   "n": "cth9191/animate",
-   "u": "https://github.com/cth9191/animate",
-   "cat": "dev",
-   "stars": 2344,
-   "d": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (bea",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "cost": "unk",
-   "src": "github",
-   "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
-  },
-  {
-   "n": "rea-agents",
-   "u": "https://github.com/morluto/rea",
+   "n": "ffmpeg-skill",
+   "u": "https://github.com/kajisho5/ffmpeg-skill",
    "cat": "dev",
    "stars": null,
-   "metric": "每周下载 305876",
-   "d": "Reverse engineer anything from your terminal or agent with one CLI and MCP server.",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "metric": "每周下载 24871",
+   "d": "Agent Skill that gives coding agents (Claude Code, Cursor, Codex) a local video editor: 41 FFmpeg tools with a machine-readable contract, contract-derived MCP server, FFmpeg capability detection, prob",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
-   "why": "已核对：有仓库链接；每周下载 305876；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
+   "why": "已核对：有仓库链接；每周下载 24871；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
+  },
+  {
+   "n": "aiwg",
+   "u": "https://github.com/jmagly/aiwg",
+   "cat": "dev",
+   "stars": null,
+   "metric": "每周下载 18598",
+   "d": "Reusable project context and specialist workflows for the AI tools you already use. AIWG places agents, skills, commands, and rules in provider-readable locations, with optional utilities for artifact",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "cost": "unk",
+   "src": "npm",
+   "why": "已核对：有仓库链接；每周下载 18598；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
   },
   {
    "n": "xelta-blender-mcp",
@@ -479,7 +540,7 @@
    "metric": "每周下载 244",
    "d": "Local MCP server that lets Claude drive Blender for Xelta through a background Blender process.",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
    "why": "已核对：有仓库链接；每周下载 244；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
@@ -492,7 +553,7 @@
    "metric": "每周下载 53",
    "d": "Drives an installed Blender headlessly so a downloaded .fbx becomes a GLB a ThreeNative game loads. Ships no Blender.",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
    "why": "已核对：有仓库链接；每周下载 53；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
@@ -505,7 +566,7 @@
    "metric": "每周下载 87",
    "d": "OrbitKit CLI — Interactive Web GUI Dashboard, TUI, Blackbox Flight Telemetry & Crash Diagnostics, Godot 4 & Blender 3D AI Skills, Model Context Protocol (MCP) Servers & Addon Manager for Claude Code, ",
    "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
    "why": "已核对：有仓库链接；每周下载 87；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
@@ -514,10 +575,10 @@
    "n": "ifBars/blender-agent-studio",
    "u": "https://github.com/ifBars/blender-agent-studio",
    "cat": "blender",
-   "stars": 131,
+   "stars": 134,
    "d": "Free, open-source Blender AI plugin for the tools you already use. Codex and Claude Code installers, local MCP tools, editable .blend files and Python source.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
@@ -526,10 +587,10 @@
    "n": "emircbngl/blender-optics-simulator",
    "u": "https://github.com/emircbngl/blender-optics-simulator",
    "cat": "blender",
-   "stars": 39,
+   "stars": 40,
    "d": "Blender add-on to design, simulate, align & render optical setups — live beam tracing, kinematic-mount auto-alignment, polarization (Jones/Stokes), interference fringes, Gaussian beams, wavelength opt",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "mcp",
    "why": "MCP 官方注册表收录。已核对：开源许可证 GPL-3.0；创建满 30 天；90 天内有更新；非 fork、未归档"
@@ -542,7 +603,7 @@
    "metric": "每周下载 428",
    "d": "此项目是对 Deepseek Harness 开发的插件，旨在包装与桥接 Blender MCP Add-on，使 DSH 上的模型可便捷对接接入当前用户工作中的 Blender 以辅助创作，且满足基础安全需要。",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
    "why": "已核对：有仓库链接；每周下载 428；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
@@ -555,7 +616,7 @@
    "metric": "每周下载 849",
    "d": "Local MCP server for Blender with a background process and offline creative skills.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
    "why": "已核对：有仓库链接；每周下载 849；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
@@ -568,7 +629,7 @@
    "metric": "每周下载 141",
    "d": "Drive the Blender on your machine from any AI agent, headless. Inspect a 3D file, convert between GLB/glTF/FBX/OBJ/STL/PLY/DAE/USD/Alembic/.blend, render a preview that comes back inline so the assist",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
    "why": "已核对：有仓库链接；每周下载 141；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
@@ -591,15 +652,15 @@
    "u": "https://github.com/sixtysevenlf/dsh-blender-plugin",
    "cat": "blender",
    "stars": null,
-   "metric": "每周下载 3579",
+   "metric": "每周下载 3071",
    "d": "DSH × Blender 直连插件（v3.0.6，GUI 优先，无头备用）：15 个模型工具让 AI 直接驱动 Blender——视口/自定义视角、持久内核 Python、时间窗/帧序列观察、内环参数搜索、无头进程与热会话（see/watch/reset/preload/warmup）、作业层、事务回滚、配方库，以及 34 family / 228 op 的契约层（catalog / 判定 / ",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "cost": "unk",
    "src": "npm",
-   "why": "已核对：有仓库链接；每周下载 3579；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
+   "why": "已核对：有仓库链接；每周下载 3071；120 天内有发布；声明了开源许可证（npm 上的包未逐个审计）"
   }
  ],
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "errors": []
 }
