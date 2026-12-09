@@ -347,21 +347,21 @@
    "stars": 2827,
    "pushed": "2026-11-25",
    "archived": false
+  },
+  {
+   "n": "garrytan/gstack",
+   "cat": "dev",
+   "m": "stack",
+   "cost": "free",
+   "d": "给 AI 写的代码做审查和 QA，拦危险命令，PR 自带证据，适配 Claude Code 等编程 Agent。",
+   "u": "https://github.com/garrytan/gstack",
+   "history": [],
+   "stars": 142955,
+   "pushed": "2026-12-09",
+   "archived": false
   }
  ],
  "candidates": [
-  {
-   "n": "garrytan/gstack",
-   "u": "https://github.com/garrytan/gstack",
-   "cat": "dev",
-   "stars": 142807,
-   "d": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "cost": "unk",
-   "src": "github",
-   "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
-  },
   {
    "n": "obsidianmd/obsidian-skills",
    "u": "https://github.com/obsidianmd/obsidian-skills",
