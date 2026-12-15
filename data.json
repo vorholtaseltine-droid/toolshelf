@@ -412,6 +412,18 @@
    "stars": 144012,
    "pushed": "2026-12-14",
    "archived": false
+  },
+  {
+   "n": "agmmnn/awesome-blender",
+   "cat": "blender",
+   "m": "grid",
+   "cost": "free",
+   "d": "Blender 插件、AI/MCP 工具、教程和 3D 资源的精选清单。",
+   "u": "https://github.com/agmmnn/awesome-blender",
+   "history": [],
+   "stars": 7998,
+   "pushed": "2026-12-14",
+   "archived": false
   }
  ],
  "candidates": [
@@ -594,18 +606,6 @@
    "cost": "unk",
    "src": "github",
    "why": "已核对：开源许可证 MIT；创建满 30 天；90 天内有更新；非 fork、未归档"
-  },
-  {
-   "n": "agmmnn/awesome-blender",
-   "u": "https://github.com/agmmnn/awesome-blender",
-   "cat": "blender",
-   "stars": 7990,
-   "d": "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "cost": "unk",
-   "src": "github",
-   "why": "已核对：开源许可证 CC0-1.0；创建满 30 天；90 天内有更新；非 fork、未归档"
   },
   {
    "n": "oil-oil/oil-ui",
